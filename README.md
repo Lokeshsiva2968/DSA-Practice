@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 0 | 0 | 5 |
+| 6 | 0 | 0 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -18,4 +18,5 @@ My solutions to LeetCode problems.
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Java](Easy/0119-pascals-triangle-ii/solution.java) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [Java](Easy/0258-add-digits/solution.java) |
 | 0412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math, String, Simulation | [Java](Easy/0412-fizz-buzz/solution.java) |
+| 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | Math | [Java](Easy/2806-account-balance-after-rounded-purchase/solution.java) |
 <!-- problems:end -->
