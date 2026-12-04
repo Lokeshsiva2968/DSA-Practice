@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 0 | 0 | 6 |
+| 7 | 0 | 0 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode problems.
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [Java](Easy/0009-palindrome-number/solution.java) |
+| 0083 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python3](Easy/0083-remove-duplicates-from-sorted-list/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Java](Easy/0118-pascals-triangle/solution.java) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Java](Easy/0119-pascals-triangle-ii/solution.java) |
 | 0258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math, Simulation, Number Theory | [Java](Easy/0258-add-digits/solution.java) |
